@@ -1,0 +1,14 @@
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\neetcode.GeneratedMSBuildEditorConfig.editorconfig
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\neetcode.AssemblyInfoInputs.cache
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\neetcode.AssemblyInfo.cs
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\neetcode.csproj.CoreCompileInputs.cache
+D:\src\_mastodonus\neetcode\neetcode\bin\Debug\net10.0\neetcode.exe
+D:\src\_mastodonus\neetcode\neetcode\bin\Debug\net10.0\neetcode.deps.json
+D:\src\_mastodonus\neetcode\neetcode\bin\Debug\net10.0\neetcode.runtimeconfig.json
+D:\src\_mastodonus\neetcode\neetcode\bin\Debug\net10.0\neetcode.dll
+D:\src\_mastodonus\neetcode\neetcode\bin\Debug\net10.0\neetcode.pdb
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\neetcode.dll
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\refint\neetcode.dll
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\neetcode.pdb
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\neetcode.genruntimeconfig.cache
+D:\src\_mastodonus\neetcode\neetcode\obj\Debug\net10.0\ref\neetcode.dll
